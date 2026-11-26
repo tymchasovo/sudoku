@@ -199,15 +199,13 @@ button:disabled {
   background:#e2e8d7;
 }
 
-.cell.selected {
-  background:var(--selected);
-  outline:1px solid #7b9169;
-  outline-offset:-4px;
-}
-
 .cell.error {
   color:var(--error);
   background:#f7e5df;
+}
+
+.cell.selected {
+  background:var(--selected);
 }
 
 .cell .pencil {
