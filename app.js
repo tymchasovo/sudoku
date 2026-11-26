@@ -266,7 +266,7 @@ document.querySelectorAll('[data-level]').forEach(button => {
   button.onclick = () => { if (button.dataset.level !== state?.level) requestGame(button.dataset.level); };
 });
 $('#help').onclick = () => {
-  openDialog('<h2>Одна клетка за другой.</h2><p>Заполни поле цифрами от 1 до 9. В каждой строке, столбце и квадрате 3×3 каждая цифра встречается один раз.</p><p>Выбери клетку и нажми цифру. «Заметки» помогают отметить варианты. «Проверить» выделяет ошибки, а «Подсказка» открывает выбранную клетку или ближайшую нерешённую.</p><p>На клавиатуре работают цифры, стрелки, Backspace, N для заметок и Ctrl / ⌘ + Z для отмены.</p><div class="dialog-actions"><button id="close-help" class="primary">Всё понятно</button></div>');
+  openDialog('<p>Заполни поле цифрами от 1 до 9. В каждой строке, столбце и квадрате 3×3 каждая цифра встречается один раз.</p><p>Выбери клетку и нажми цифру. «Заметки» помогают отметить варианты. «Проверить» выделяет ошибки, а «Подсказка» открывает выбранную клетку или ближайшую нерешённую.</p><p>На клавиатуре работают цифры, стрелки, Backspace, N для заметок и Ctrl / ⌘ + Z для отмены.</p><div class="dialog-actions"><button id="close-help" class="primary">Всё понятно</button></div>');
   $('#close-help').onclick = closeDialog;
 };
 $('#dialog').addEventListener('close', () => { lastTick = performance.now(); render(); });

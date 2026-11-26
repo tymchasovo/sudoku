@@ -56,6 +56,7 @@ button:disabled {
 }
 
 .header {
+  margin-bottom:30px;
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -79,30 +80,6 @@ button:disabled {
   height:30px;
   background:none;
   font:18px Georgia,serif;
-}
-
-.intro {
-  margin:48px 0 32px;
-}
-
-.eyebrow {
-  font-size:10px;
-  letter-spacing:2.2px;
-  font-weight:600;
-  color:var(--muted);
-  margin:0 0 13px;
-}
-
-h1 {
-  font:400 38px/1.16 LocalSerif,Georgia,serif;
-  letter-spacing:-1.5px;
-  margin:0;
-}
-
-.subtitle {
-  color:var(--muted);
-  font-size:14px;
-  margin:12px 0 0;
 }
 
 .game-top {
@@ -224,7 +201,8 @@ h1 {
 
 .cell.selected {
   background:var(--selected);
-  box-shadow:inset 0 0 0 2px #7b9169;
+  outline:1px solid #7b9169;
+  outline-offset:-4px;
 }
 
 .cell.error {
@@ -312,7 +290,8 @@ h1 {
 .status {
   min-height:30px;
   font-size:12px;
-  color:var(--muted);
+  font-weight:600;
+  color:var(--ink);
   text-align:center;
   margin:18px 0 0;
   line-height:1.5;
@@ -352,11 +331,6 @@ footer {
 .pause-flower {
   font-size:56px;
   color:#a2ae8f;
-}
-
-.pause-overlay h2 {
-  font:30px Georgia,serif;
-  margin:20px 0 0;
 }
 
 .pause-overlay p {
@@ -443,9 +417,6 @@ dialog .dialog-actions {
   .app {
     padding-top:45px;
   }
-  .intro {
-    margin-top:54px;
-  }
   .board {
     max-height:470px;
   }
@@ -453,36 +424,20 @@ dialog .dialog-actions {
     max-width:470px;
     margin:auto;
   }
-  .intro,footer {
+  footer {
     max-width:470px;
     margin-left:auto;
     margin-right:auto;
   }
-  .intro h1 {
-    font-size:38px;
-  }
   .header {
     max-width:560px;
-    margin:auto;
+    margin:0 auto 30px;
   }
 }
 
 @media(max-width:480px) {
   .app {
     padding:calc(18px + env(safe-area-inset-top)) 20px calc(16px + env(safe-area-inset-bottom));
-  }
-  .intro {
-    margin:30px 0 25px;
-  }
-  h1 {
-    font-size:31px;
-  }
-  .eyebrow {
-    font-size:9px;
-    letter-spacing:1.7px;
-  }
-  .subtitle {
-    font-size:12px;
   }
   .difficulty button {
     padding:8px 10px;
@@ -528,9 +483,6 @@ dialog .dialog-actions {
   .tools button {
     min-width:42px;
     font-size:9px;
-  }
-  h1 {
-    font-size:28px;
   }
 }
 

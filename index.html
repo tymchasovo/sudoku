@@ -16,11 +16,10 @@
 <body>
   <main class="app">
     <header class="header"><a class="wordmark" href="./" aria-label="Судоку — главная">судоку<span>.</span></a><button class="help-button" id="help" aria-label="Как играть">?</button></header>
-    <section class="intro"><p class="eyebrow">МАЛЕНЬКАЯ ПАУЗА ДЛЯ СЕБЯ</p><h1>Всё на своих местах.</h1><p class="subtitle">Одна клетка за другой.</p></section>
     <section class="game" aria-label="Игра судоку">
       <div class="game-top"><div class="difficulty" role="group" aria-label="Сложность"><button data-level="easy" aria-pressed="true">Легко</button><button data-level="medium" aria-pressed="false">Средне</button><button data-level="hard" aria-pressed="false">Сложно</button></div><button id="new-game" class="new-game">Новая игра <span aria-hidden="true">↗</span></button></div>
       <div class="game-meta"><span id="progress">Заполнено 0 из 81</span><button id="pause" class="timer" aria-label="Пауза"><span id="time">00:00</span><span id="pause-symbol" aria-hidden="true">Ⅱ</span></button></div>
-      <div class="board-wrap"><div id="board" class="board" role="grid" aria-label="Поле судоку 9 на 9"></div><div id="pause-overlay" class="pause-overlay" hidden><span class="pause-flower" aria-hidden="true">✳</span><h2>Можно выдохнуть.</h2><p>Партия подождёт.</p><button id="resume" class="primary">Продолжить</button></div></div>
+      <div class="board-wrap"><div id="board" class="board" role="grid" aria-label="Поле судоку 9 на 9"></div><div id="pause-overlay" class="pause-overlay" hidden><span class="pause-flower" aria-hidden="true">✳</span><p>Партия подождёт.</p><button id="resume" class="primary">Продолжить</button></div></div>
       <div class="tools"><button id="undo"><span class="tool-symbol" aria-hidden="true">↶</span><span>Отмена</span></button><button id="erase"><span class="tool-symbol" aria-hidden="true">⌫</span><span>Стереть</span></button><button id="notes" aria-pressed="false"><span class="tool-symbol" aria-hidden="true">✎</span><span>Заметки</span><span class="notes-dot" aria-hidden="true"></span></button><button id="check"><span class="tool-symbol" aria-hidden="true">✓</span><span>Проверить</span></button><button id="hint"><span class="tool-symbol" aria-hidden="true">☼</span><span>Подсказка</span></button></div>
       <div id="keypad" class="keypad" role="group" aria-label="Ввод цифр"></div>
       <p id="status" class="status" role="status" aria-live="polite">Выбери клетку, затем цифру.</p>
