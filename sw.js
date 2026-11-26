@@ -1,5 +1,5 @@
-const CACHE = 'warm-sudoku-v4';
-const FILES = ['./', './index.html', './style.css?v=4', './app.js?v=4', './sudoku.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
+const CACHE = 'warm-sudoku-v5';
+const FILES = ['./?v=5', './style.css?v=4', './app.js?v=4', './sudoku.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
 });
@@ -9,7 +9,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
   event.respondWith(caches.open(CACHE).then(async cache => {
-    const cached = await cache.match(event.request);
+    const cached = await cache.match(event.request.mode === 'navigate' ? './?v=5' : event.request);
     if (cached) return cached;
     return fetch(event.request);
   }));
