@@ -302,7 +302,7 @@ if (state) {
 } else startGame('easy');
 
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').then(async registration => {
+  navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(async registration => {
     const ready = await navigator.serviceWorker.ready;
     if (ready.active) $('#save-state').textContent = 'Сохранено на устройстве · доступно офлайн';
   }).catch(() => { $('#save-state').textContent = 'Прогресс сохраняется · офлайн пока недоступен'; });
